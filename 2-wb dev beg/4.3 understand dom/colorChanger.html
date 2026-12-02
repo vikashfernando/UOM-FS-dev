@@ -9,14 +9,23 @@
 
         <form>
             Choose a color <input type="text" id="colorInput">
-            <button type=submit id="buttonSubmit">submit</button>
         </form>
 
 
 
         <script>
-            let var1=newColor;
-            let hi1= document.getElementById("h1Text").style.color=newColor;
+            let var1=document.getElementById("colorInput");
+
+            
+
+            //event listner
+            var1.addEventListner("input",function(){
+                //set color to a specific element
+                document.getElementById("h1Text").style.color=var1;
+
+            })
+
+
 
         </script>
     </body>

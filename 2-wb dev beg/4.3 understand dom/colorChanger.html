@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>dom test</title>
+        <title>DOM Test</title>
     </head>
     <body>
         <h1 id="h1Text">Hello! Welcome to my website</h1>
-        <p id="para1">Above text changes when you select a color.</p>
+        <p>Above text changes when you type a color.</p>
 
         <form>
             Choose a color <input type="text" id="colorInput">
@@ -14,18 +14,13 @@
 
 
         <script>
-            let var1=document.getElementById("colorInput");
-
+            const h1Text=document.getElementById("h1Text");
+            const colorInput=document.getElementById("colorInput");
             
-
             //event listner
-            var1.addEventListner("input",function(){
-                //set color to a specific element
-                document.getElementById("h1Text").style.color=var1;
-
+            colorInput.addEventListener("input",function(){
+                h1Text.style.color=colorInput.value;
             })
-
-
 
         </script>
     </body>

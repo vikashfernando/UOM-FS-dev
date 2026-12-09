@@ -4,14 +4,36 @@
         <title>events</title>
     </head>
     <body>
+        <p>event 1</p>
         <button id="btn1">click me</button>
+
+        <p>event 2</p>
+        <h1 id="h11">Move your mouse here</h1>
 
 
 
         <script>
+
+            //event1
             btn1.addEventListener("click",function(){
-                alert("welcome to events")
-            })
+                alert("welcome to events");
+            });
+
+            //event2.1
+            h11.addEventListener("mouseover",function(){
+                document.getElementById("h11").style.color="red";
+            });
+
+            //event2.2
+            h11.addEventListener("mouseout",function(){
+                document.getElementById("h11").style.color="black";
+            });
+
+
+
+
+
+
         </script>
 
     </body>

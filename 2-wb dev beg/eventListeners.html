@@ -4,12 +4,19 @@
         <title>events</title>
     </head>
     <body>
-        <p>event 1</p>
+        <p>event1</p>
         <button id="btn1">click me</button>
 
-        <p>event 2</p>
+        <p>event2</p>
         <h1 id="h11">Move your mouse here</h1>
 
+        <p>event3</p>
+
+        <form>
+            <label>input ur txt here</label>
+            <input id="input1" placeholder="type here">
+        </form>
+        <h1 id="h22"></h1>
 
 
         <script>
@@ -29,10 +36,10 @@
                 document.getElementById("h11").style.color="black";
             });
 
-
-
-
-
+            //event3
+            input1.addEventListener("input",function(){
+                document.getElementById("h22").innerText=document.getElementById("input1").value;
+            })
 
         </script>
 
